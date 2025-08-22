@@ -14,12 +14,12 @@ morse_dict = {
 }
 
 
-print("Hi this program will let you convert your message to morse code")
+print("Hi, this program will convert your message into Morse code.")
 
 stop = False
 
 while stop != True:
-    message = input("Write your message: ")
+    message = input("Enter your message: ")
     for character in message:
         try:
             print(morse_dict[character.upper()])
@@ -30,6 +30,6 @@ while stop != True:
                 time.sleep(1)
             else:
                 time.sleep(3)
-    msg = input("Do you want to stop? [y/n]: ")
+    msg = input("Do you want to exit? [y/n]: ")
     if msg.lower() == "y":
         break
